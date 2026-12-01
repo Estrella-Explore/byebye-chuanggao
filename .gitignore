@@ -1,0 +1,7 @@
+token.txt
+config.json
+cas_last.html
+payload_dry.json
+last_payload.json
+__pycache__/
+.venv/

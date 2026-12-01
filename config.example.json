@@ -1,0 +1,11 @@
+{
+ "_说明": "把本文件复制成 config.json 再改。config.json 已在 .gitignore 里，不会进版本库。所有键都可以省略。",
+ "_xh": "学号。省略时自动用 token 里 JWT 的 sub（也就是当前登录的账号），所以通常根本不用填。",
+ "xh": "2025000000",
+ "_name": "姓名。要进 payload 的 name 字段，服务端会拿它跟 token 账号核对，所以必须和真实姓名一致。",
+ "name": "张三",
+ "_device": "固定机型（可选）。省略则每次启动从 devices.json 随机挑一条。取值是 devices.json 里的 model。",
+ "_device_example": "PHK110",
+ "_imei": "固定 imei（可选）。省略则每次随机一个 UUID。一般不用填。",
+ "_imei_example": "00000000-0000-4000-8000-000000000000"
+}

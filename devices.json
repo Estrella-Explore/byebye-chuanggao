@@ -1,0 +1,20 @@
+{
+ "_说明": "机型池。每次启动随机挑一条，用来生成 User-Agent 与 payload 的 phoneVersion。model/manufacturer/release/sdk/build_id 对应 Android 的 Build.MODEL / Build.MANUFACTURER / Build.VERSION.RELEASE / Build.VERSION.SDK_INT / Build.ID。想固定机型就在 config.json 里写 \"device\": \"<model>\"。",
+ "devices": [
+  {"model": "23127PN0CC", "manufacturer": "Xiaomi", "release": "14", "sdk": 34, "build_id": "UKQ1.231003.002"},
+  {"model": "22081212C", "manufacturer": "Xiaomi",  "release": "13", "sdk": 33, "build_id": "TKQ1.221114.001"},
+  {"model": "2211133C",  "manufacturer": "Xiaomi",  "release": "13", "sdk": 33, "build_id": "TKQ1.221114.001"},
+  {"model": "23113RKC6C", "manufacturer": "Xiaomi", "release": "14", "sdk": 34, "build_id": "UKQ1.230804.001"},
+  {"model": "PHK110",    "manufacturer": "OnePlus", "release": "13", "sdk": 33, "build_id": "TP1A.220905.001"},
+  {"model": "PJD110",    "manufacturer": "OnePlus", "release": "14", "sdk": 34, "build_id": "UKQ1.230924.001"},
+  {"model": "PGZ110",    "manufacturer": "OnePlus", "release": "12", "sdk": 31, "build_id": "SP1A.210812.016"},
+  {"model": "V2241A",    "manufacturer": "vivo",    "release": "13", "sdk": 33, "build_id": "TP1A.220624.014"},
+  {"model": "V2309A",    "manufacturer": "vivo",    "release": "14", "sdk": 34, "build_id": "UKQ1.230924.001"},
+  {"model": "PGFM10",    "manufacturer": "OPPO",    "release": "13", "sdk": 33, "build_id": "TP1A.220905.001"},
+  {"model": "PGT-AN00",  "manufacturer": "HUAWEI",  "release": "12", "sdk": 31, "build_id": "HUAWEIPGT-AN00"},
+  {"model": "ALN-AL00",  "manufacturer": "HUAWEI",  "release": "14", "sdk": 34, "build_id": "HUAWEIALN-AL00"},
+  {"model": "RMX3820",   "manufacturer": "realme",  "release": "13", "sdk": 33, "build_id": "TP1A.220905.001"},
+  {"model": "SM-S9110",  "manufacturer": "samsung", "release": "14", "sdk": 34, "build_id": "UP1A.231005.007"},
+  {"model": "MEIZU 20",  "manufacturer": "meizu",   "release": "13", "sdk": 33, "build_id": "TQ3A.230805.001"}
+ ]
+}
